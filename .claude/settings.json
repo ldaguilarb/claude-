@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "learn-claude": {
+      "source": {
+        "source": "github",
+        "repo": "maludb/learn-claude"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "learn-claude@learn-claude": true
+  }
+}
